@@ -1,0 +1,6 @@
+name = "dai-dong-register-event"
+main = "src/index.js"
+compatibility_date = "2026-12-12"
+
+[vars]
+REGISTER_APP_URL = "https://script.google.com/macros/s/AKfycbzf4iu6kZ_rnYXA1yEVnzqu2my9xVxrBmzeWcfnBLAZPOEWh8s7pcADwJaBDEIkOY9qOQ/exec"
