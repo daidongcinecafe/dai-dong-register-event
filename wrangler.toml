@@ -3,4 +3,6 @@ main = "src/index.js"
 compatibility_date = "2026-12-10"
 
 [vars]
-REGISTER_APP_URL = "https://script.google.com/macros/s/AKfycbzf4iu6kZ_rnYXA1yEVnzqu2my9xVxrBmzeWcfnBLAZPOEWh8s7pcADwJaBDEIkOY9qOQ/exec"
+REGISTER_APP_URL = "https://script.google.com/macros/s/AKfycbyemUE5LKb7P6HVve4km3EpGKATkdeLkNBKbE_JWv6Gpfzu7iJ-Bf1M_hZo7SdPdaLY/exec"
+
+
