@@ -41,7 +41,7 @@ function renderPage(registerUrl) {
 <body>
   <div class="shell">
     <header>
-      <div><div class="brand">ĐẠI ĐỒNG CINÉ CAFÉ</div><div class="sub">FILM · COFFEE · CULTURE · COMMUNITY</div></div>
+      <div><div class="brand">ĐẠI ĐỒNG CINÉ CAFÉ</div><div class="sub">COFFEE · FILM · CULTURE · COMMUNITY</div></div>
       <div class="eyebrow">Event Registration</div>
     </header>
     <main>
@@ -54,7 +54,7 @@ function renderPage(registerUrl) {
         <div class="fallback">Nếu biểu mẫu không hiển thị, <a id="direct-link" href="#" target="_blank" rel="noopener">mở trang đăng ký trực tiếp</a>.</div>
       </section>
     </main>
-    <footer>ĐẠI ĐỒNG CINÉ CAFÉ · FILM · COFFEE · CULTURE · COMMUNITY</footer>
+    <footer>ĐẠI ĐỒNG CINÉ CAFÉ · COFFEE · FILM · CULTURE · COMMUNITY</footer>
   </div>
   <script>
     const registerUrl = ${safeUrl};
