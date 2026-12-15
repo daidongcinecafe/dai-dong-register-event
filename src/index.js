@@ -1,4 +1,6 @@
-const DEFAULT_REGISTER_URL = "https://script.google.com/macros/s/AKfycbzf4iu6kZ_rnYXA1yEVnzqu2my9xVxrBmzeWcfnBLAZPOEWh8s7pcADwJaBDEIkOY9qOQ/exec";
+//WHAT COFFEE const DEFAULT_REGISTER_URL = "https://script.google.com/macros/s/AKfycbzf4iu6kZ_rnYXA1yEVnzqu2my9xVxrBmzeWcfnBLAZPOEWh8s7pcADwJaBDEIkOY9qOQ/exec";
+//8MM FILM NIGHT
+const DEFAULT_REGISTER_URL = "https://script.google.com/macros/s/AKfycbyemUE5LKb7P6HVve4km3EpGKATkdeLkNBKbE_JWv6Gpfzu7iJ-Bf1M_hZo7SdPdaLY/exec";
 
 function renderPage(registerUrl) {
   const safeUrl = JSON.stringify(registerUrl);
